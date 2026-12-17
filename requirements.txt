@@ -19,9 +19,8 @@ pillow==13.0.0
 protobuf==7.37.0
 pyarrow==26.0.1
 pydeck==0.9.4
-python-d==1.0.0otenv
+python-dotenv==1.0.0
 python-dateutil==4.0.0
-python-env==1.0.0
 python-multipart==0.0.34
 referencing==0.37.0
 requests==2.34.2
